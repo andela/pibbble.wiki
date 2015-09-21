@@ -4,5 +4,20 @@
 
 To contribute to the Pibbble repository, you must first have the Pibbble code-base on your local machine. Then you can create a feature branch using:
 
-    > git checkout -b feature/ownfeature staging
+    > git checkout -b feature/own-feature staging
 
+After working on the project on your local branch, push the feature branch to the remote repository:
+
+    > git push origin feature/own-feature
+
+Now, send a pull request on GitHub against the staging branch with a summary description of all the changes made to the project as the title of the pull request.
+
+Then you can delete both the remote and local branches created.
+
+To delete the remote branch, use:
+
+    > git push origin :feature/own-feature
+
+To delete the local branch, use:
+
+    > git branch --delete feature/own-feature
