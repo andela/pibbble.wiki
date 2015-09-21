@@ -11,7 +11,7 @@ The main setting we need to override is the PHP version. As of the time of writi
 ```
 machine:
   php:
-    version: 5.5.11
+    version: 5.5.12
 ```
 
 *save the file*, commit and push.
