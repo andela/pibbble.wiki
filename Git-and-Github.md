@@ -21,3 +21,7 @@ To delete the remote branch, use:
 To delete the local branch, use:
 
     > git branch --delete feature/own-feature
+
+## Naming branches
+
+Apart from the [master] & staging branches. There will be 2 types of branches which are the feature and hotfix branches.
