@@ -24,4 +24,4 @@ To delete the local branch, use:
 
 ## Naming branches
 
-Apart from the [master] & staging branches. There will be 2 types of branches which are the feature and hotfix branches.
+Apart from the     master & staging branches. There will be 2 types of branches which are the feature and hotfix branches.
