@@ -6,7 +6,7 @@ Below are steps which might be helpful in the future in case TravisCI is needed 
 
 Create a `travis.yml` file that will be placed in the root folder of the project. This overrides the setting assumed by TravisCI.
 
-The main setting we need to override is the PHP version. As of the time of writing CircleCI assumed that your php project requires PHP version `5.3`. Laravel 5.1 however requires PHP version `5.5`. So in that travis.yml let's write the following:
+The main setting we need to override is the PHP version. As of the time of writing, TravisCI assumed that your php project requires PHP version `5.3`. Laravel 5.1 however requires PHP version `5.5`. So in that travis.yml let's write the following:
 
 ```
 machine:
