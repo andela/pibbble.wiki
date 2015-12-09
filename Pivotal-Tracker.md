@@ -10,6 +10,8 @@
   3. 2 - The task should take two days to complete.
   4. 3 - The task should take three days to complete.
   5. Tasks that take undefined days (like one and a half days), are given points rounded off. E.g a task that takes one and a half days will be given 2 points.
-4. Once they start work on their task, it is being tracked as ongoing on Pivotal Tracker. When the task is complete, you can then submit a pull request in this format `[Pibbble][Task ID] <A summary of what you have done>`. 
-An example would be `git commit -m "[Pibbble][#102837463] Initial Commit"`.
+4. Once they start work on their task, it is being tracked as ongoing on Pivotal Tracker. When the task is complete, you can then submit a pull request in this format `[Pibbble][Task ID] <A summary of what you have done>`.
+ 
+  An example would be `git commit -m "[Pibbble][#102837463] Initial Commit"`.
+  Note that commit messages must start with a Uppercase letters
 
