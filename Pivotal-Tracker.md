@@ -4,7 +4,7 @@
 
 1. Tasks can be assigned by the project manager or developers themselves.
 2. When already assigned, the developers can then click on the start button as soon as they start the task.
-3. Note that stories in Pivotal Tracker are assigned points based on how long the duration they are supposed to be completed. The points are awarded as follows.
+3. Note that stories in Pivotal Tracker are assigned points based on the duration they are supposed to take to be completed. The points are awarded as follows.
   1. 0 - The task should take half a day to complete. 
   2. 1 - The task should take one day to complete.
   3. 2 - The task should take two days to complete.
