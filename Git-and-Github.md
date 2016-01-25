@@ -12,6 +12,14 @@ After working on the project on your local branch, push the feature branch to th
 
 Now, send a pull request on GitHub against the staging branch with a summary description of all the changes made to the project as the title of the pull request.
 
+The Pull Request title should be in the following format
+
+    > [PivotalStoryType #StoryID] Brief Summary of the Pull Request(Usually same title as the Pivotal Tracker Story) 
+
+An example of a Pull Request is
+
+    > [Feature #12398421] Authentication of Users using OAuth
+
 Then you can delete both the remote and local branches created.
 
 To delete the remote branch, use:
